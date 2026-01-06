@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+.env/
+
+# Models
+models/*.gguf
+models/*.bin
+models/*.pt
+models/*.pth
+
+# Python junk
+__pycache__/
+*.pyc
+venv/
+models/
+*.gguf
+*.bin
+*.dll
+*.pt
+*.pth
+__pycache__/
